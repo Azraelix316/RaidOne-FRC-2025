@@ -1,0 +1,65 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 5.947002551020408,
+        "y": 0.6485650510204073
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 5.611732926281386,
+        "y": 1.9946764081937398
+      },
+      "isLocked": false,
+      "linkedName": "Processor"
+    },
+    {
+      "anchor": {
+        "x": 5.081441326530612,
+        "y": 3.0213966836734687
+      },
+      "prevControl": {
+        "x": 5.17652108882001,
+        "y": 2.790182845845817
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "2C"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [
+    {
+      "fieldPosition": {
+        "x": 4.85,
+        "y": 3.4
+      },
+      "rotationOffset": 0.0,
+      "minWaypointRelativePos": 0.66,
+      "maxWaypointRelativePos": 1.0,
+      "name": "Point Towards Zone"
+    }
+  ],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 5.0,
+    "maxAcceleration": 3.5,
+    "maxAngularVelocity": 180.0,
+    "maxAngularAcceleration": 90.0,
+    "nominalVoltage": 11.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0.0,
+    "rotation": 119.99999999999999
+  },
+  "reversed": false,
+  "folder": "CenterPaths",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -90.0
+  },
+  "useDefaultConstraints": true
+}
